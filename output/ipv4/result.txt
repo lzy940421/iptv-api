@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-14 09:44:22,http://nas.lyfkai.cn:19999/rtp/239.254.96.96:8550
+2026-12-15 15:33:13,http://nas.lyfkai.cn:19999/rtp/239.254.96.96:8550
 
 央视频道,#genre#
 CCTV-1,http://nas.lyfkai.cn:19999/rtp/239.254.96.96:8550
@@ -14,8 +14,8 @@ CCTV-10,http://nas.lyfkai.cn:19999/rtp/239.69.1.105:10268
 CCTV-11,http://nas.lyfkai.cn:19999/rtp/239.69.1.154:10560
 CCTV-16,http://173.208.234.146/live/cctv16.m3u8
 CCTV-17,http://173.208.234.146/live/cctv17.m3u8
-CCTV-17,http://home.amucn.net:8800/rtp/239.49.8.52:9810
 CCTV-17,http://nas.lyfkai.cn:19999/rtp/239.69.1.152:10548
+CCTV-17,http://home.amucn.net:8800/rtp/239.49.8.52:9810
 
 卫视频道,#genre#
 东方卫视,http://173.208.234.146/live/dfws.m3u8
@@ -41,6 +41,7 @@ CCTV-17,http://nas.lyfkai.cn:19999/rtp/239.69.1.152:10548
 江津新闻综合,http://222.179.155.21:1935/ch1.m3u8
 江津新闻综合,http://222.179.155.21:1935/ch1.m3u8?zzhongqd
 铜梁综合,http://183.64.174.171:40123/ch1.m3u8
+铜梁综合,http://183.64.174.171:40123/ch1.m3u8?zzhongqd
 
 少儿频道,#genre#
 
